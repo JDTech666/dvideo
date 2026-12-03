@@ -14,6 +14,8 @@
 
 `host/` 目录包含 Windows、macOS 和 Linux 的本地组件安装包。它仅供 YouTube 版本配合使用；无 YouTube 版本不需要安装。
 
+Windows 安装包包含 `install-dependencies.ps1`，可通过 WinGet 一键安装 Python、yt-dlp、ffmpeg 和 Deno。也可以运行 `install.ps1`，在检测到缺少依赖时按提示自动调用该脚本。安装依赖后请重新打开 PowerShell，再运行 host 安装程序完成注册。
+
 ## 隐私与权限
 
 扩展会读取当前网页媒体元素和媒体网络请求，用于展示可检测的媒体。YouTube 版本使用本地组件下载 YouTube 内容时，可能会将 Chrome 中的 YouTube cookies 交给本机组件；本机组件随后按需向 YouTube 发出请求。详见 [隐私政策](https://video-grabber-web.vercel.app/privacy.html)。
